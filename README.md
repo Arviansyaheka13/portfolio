@@ -1,7 +1,4 @@
-# Arviansyah Eka Pasyutra Kaerumantana — Editorial Portfolio
-
-Website portofolio personal bergaya **dark literary editorial** yang terinspirasi dari [raflymaulana.com](https://raflymaulana.com/), dibangun menggunakan **Node.js** tanpa ketergantungan *package* eksternal yang berat, dan diisi penuh menggunakan data CV resmi **Arviansyah Eka Pasyutra Kaerumantana**.
-
+# Arviansyah Eka Pasyutra Kaerumantana 
 ---
 
 ## Fitur Utama
